@@ -8,6 +8,19 @@ document.addEventListener('DOMContentLoaded', () => {
     const header = document.getElementById('main-header');
     const scrollIndicator = document.querySelector('.scroll-indicator');
 
+    // Scroll indicator click
+    if (scrollIndicator) {
+        scrollIndicator.addEventListener('click', () => {
+            const collections = document.getElementById('collections');
+            if (collections) {
+                window.scrollTo({
+                    top: collections.offsetTop - 80,
+                    behavior: 'smooth'
+                });
+            }
+        });
+    }
+
     // Header scroll effect
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {

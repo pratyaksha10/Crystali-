@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crystaliś | Luxury Beaded Artistry</title>
+    <meta name="description"
+        content="Experience the pinnacle of handcrafted luxury with AETHER's exclusive beaded purse collection.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="purseimages/favicon.ico">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Inter:wght@100;200;300;400&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header id="main-header">
+        <nav class="container">
+            <div class="logo-container">
+                <span class="brand-name">Crystaliś</span>
+                <span class="brand-subname">Pratyaksha</span> 
+            </div>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#collections">Collection</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="mobile-menu-toggle" role="button" aria-label="Toggle Menu">
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-bg">
+                <img src="purseimages/heropicture.avif" alt="Crystaliś Luxury Editorial">
+            </div>
+            <div class="hero-content">
+                <h1 class="reveal-text">THE ART OF <br><span>PRECISION</span></h1>
+                <p class="fade-in">Meticulously handcrafted, one bead at a time.</p>
+                <div class="hero-actions fade-in">
+                    <a href="#collections" class="btn btn-primary">EXPLORE COLLECTION</a>
+                    <a href="#customize" class="btn btn-secondary btn-customize">CUSTOMIZE YOUR DESIGN</a>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="mouse"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- New Introduction Section -->
+        <section class="intro-section container" id="about">
+            <div class="intro-grid">
+                <div class="intro-text" data-aos="fade-up">
+                    <span class="eyebrow">The Philosophy</span>
+                    <h2 class="intro-heading">Woven from light,<br>crafted for eternity.</h2>
+                    <p class="intro-p">At Crystaliś, we believe that a bag is more than an accessory—it's a vessel for
+                        your most precious moments. Every bead is hand-selected and meticulously placed to catch the
+                        light in a symphony of brilliance.</p>
+
+                    <div class="intro-stats">
+                        <div class="stat-item">
+                            <span class="stat-num">2000+</span>
+                            <span class="stat-label">Beads per piece</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-num">100hrs</span>
+                            <span class="stat-label">Hand-crafting</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="intro-image-container" data-aos="reveal-right">
+                    <div class="image-wrapper main-img">
+                        <img src="purseimages/0a5ff4566899da9f41b2c994a704a053.jpg"
+                            alt="Detail of beaded craftsmanship">
+                    </div>
+                    <div class="image-wrapper sub-img" data-aos="fade-left" data-aos-delay="300">
+                        <img src="purseimages/0d53abf614a4e5b642a635fe63b141cf.jpg" alt="Beaded texture close-up">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="collection-intro container" id="collections">
+            <h2 class="section-title">COLLECTION</h2>
+            <p class="section-subtitle">A symphony of light and texture, captured in glass and silk.</p>
+        </section>
+
+        <section class="products-grid container">
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/058dc1ef6225712dd52b9eacb74af079.jpg" alt="Azure Crystal">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>AZURE CRYSTAL</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/058ebfb45531e3670f335e9af44235c0.jpg" alt="Lumina Pearl">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>LUMINA PEARL</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/0a5ff4566899da9f41b2c994a704a053.jpg" alt="Seraphina Gold">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>SERAPHINA GOLD</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/0d53abf614a4e5b642a635fe63b141cf.jpg" alt="Ethereal Rose">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>ETHEREAL ROSE</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/19bc2c8dfe220cfc51dcf5b76bca9130.jpg" alt="Midnight Onyx">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>MIDNIGHT ONYX</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/19fd9022b97d1c22fec4bfd71e9206f5.jpg" alt="Velvet Dusk">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>VELVET DUSK</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/2748d331001a381c65565c1a0c52ea02.jpg" alt="Aurelia Sun">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>AURELIA SUN</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/2cc87a875be4286c59d0196f00fad7a8.jpg" alt="Prism Light">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>PRISM LIGHT</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/2e79dc3b2c9d0722b1246b60fa05f374.jpg" alt="Ivory Mist">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>IVORY MIST</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/3221903d27bc6efe511547368a5b4d87.jpg" alt="Solstice Amber">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>SOLSTICE AMBER</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/3337ea998809cbe7ebafc61b9aebb337.jpg" alt="Zenith Blue">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>ZENITH BLUE</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/427eae92873a6cc5090498a693ad00bf.jpg" alt="Mirage Sand">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>MIRAGE SAND</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/464159df881d57138d40a2b8d14ea7fe.jpg" alt="Nova Silver">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>NOVA SILVER</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/50f89eb1f7100112d7885d354fd4b5df.jpg" alt="Amethyst Bloom">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>AMETHYST BLOOM</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/5303b8b1bb3c11d016f9302ea279a9d8.jpg" alt="Saffron Glow">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>SAFFRON GLOW</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/5f4861d502f31aa619edee61342d6267.jpg" alt="Emerald Isle">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>EMERALD ISLE</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/605207e9928b51005d07959781a54b0b.jpg" alt="Obsidian Night">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>OBSIDIAN NIGHT</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/6548837d1d99b44c6ba283c4eb83c65c.jpg" alt="Quartz Spark">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>QUARTZ SPARK</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/6aa64bb34cfd5c6003ef90c59a1e7983.jpg" alt="Ruby Ember">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>RUBY EMBER</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/71883dba1242944b3b45b8a36b52ecef.jpg" alt="Midnight Ember">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>MIDNIGHT EMBER</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/77b8b510504ad2c566ceab0502028b62.jpg" alt="Jade Whisper">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>JADE WHISPER</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/77d6a44063e71329cc33d5b7fe930f41.jpg" alt="Opal Dream">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>OPAL DREAM</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/794a978cdb44067a86e2aaede3c432e6.jpg" alt="Topaz Glow">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>TOPAZ GLOW</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/9533eb09aa2259ecf090f8e6289186f0.jpg" alt="Diamond Peak">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>DIAMOND PEAK</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/aec8094326e9b52c47f7db8ff1695864.jpg" alt="Slate Shimmer">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>SLATE SHIMMER</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/b8440adc94d5060a4786f776b95f90d4.jpg" alt="Bronze Tide">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>BRONZE TIDE</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/bb4ee7581d3d0a1e3b22f0c673e0de51.jpg" alt="Lilac Haze">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>LILAC HAZE</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/c27413838a51118220ff9cdc2d660df1.jpg" alt="Copper Coil">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>COPPER COIL</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/c2ce0e59a131d558433f78c5726e7e69.jpg" alt="Turquoise Sea">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>TURQUOISE SEA</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/c778db75030d061ffaae3df519aad346.jpg" alt="Pearl Essence">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>PEARL ESSENCE</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/d2f55c6cbf1774dc98aefcee20460da8.jpg" alt="Silver Mist">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>SILVER MIST</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/d46646c190e444a0e966049a3c30003e.jpg" alt="Coral Reef">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>CORAL REEF</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/dfa0d213f550cb39df5c03af9c7c237b.jpg" alt="Shadow Silk">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>SHADOW SILK</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/e1b8539b08dcf09e23fdf502e962b45b.jpg" alt="Gilded Leaf">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>GILDED LEAF</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/e61c313df774997efdd9e522c82b1f7e.jpg" alt="Moonlight Satin">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>MOONLIGHT SATIN</h3>
+
+                </div>
+            </div>
+            <div class="product-card" data-aos="fade-up">
+                <div class="product-image">
+                    <img src="purseimages/ee278b4a2027243e5087d8023a046cc8.jpg" alt="Starry Night">
+                    <div class="product-overlay"><button class="btn-quick-view btn-customize">CUSTOMIZE YOUR
+                            DESIGN</button></div>
+                </div>
+                <div class="product-info">
+                    <h3>STARRY NIGHT</h3>
+                </div>
+            </div>
+        </section>
+
+        <section class="featured-banner">
+            <div class="banner-content">
+                <span class="eyebrow">Crystaliś</span>
+                <h2>Crystaliś turns fleeting brilliance into <br> something you can carry forever. <br>Here every
+                    shimmer
+                    feels personal, and <br>every piece becomes timeless.</h2>
+
+            </div>
+        </section>
+
+        <section class="newsletter container">
+            <div class="newsletter-inner">
+                <h3>Join the Craft</h3>
+                <p>Be part of our artisanal journey and collaborate on future masterpieces.</p>
+                <div class="newsletter-actions">
+                    <button id="open-join-modal" class="btn btn-dark-outline">JOIN US</button>
+                    <a href="https://instagram.com/pratycreates" target="_blank" class="btn btn-dark-outline">CONTACT ON
+                        INSTAGRAM</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Join Modal -->
+        <div id="join-modal" class="modal">
+            <div class="modal-content">
+                <span class="close-modal">&times;</span>
+                <div class="modal-header">
+                    <h2>JOIN THE CRAFT</h2>
+                    <p>Share your vision and join our artisanal community.</p>
+                </div>
+                <form id="join-form" action="https://formspree.io/f/xdayvopv" method="POST">
+                    <div class="form-group">
+                        <label for="join-name">FULL NAME</label>
+                        <input type="text" id="join-name" name="name" required placeholder="Enter your name">
+                    </div>
+                    <div class="form-group">
+                        <label for="join-email">EMAIL ADDRESS</label>
+                        <input type="email" id="join-email" name="email" required placeholder="Enter your email">
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-container">
+                            Interested in joining the crafting process?
+                            <input type="checkbox" name="interest_crafting" value="Yes">
+                            <span class="checkmark"></span>
+                        </label>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-container">
+                            Looking to collaborate on a design?
+                            <input type="checkbox" name="interest_collaboration" value="Yes">
+                            <span class="checkmark"></span>
+                        </label>
+                    </div>
+                    <div class="form-group">
+                        <label for="join-notes">TELL US MORE</label>
+                        <textarea id="join-notes" name="notes"
+                            placeholder="How would you like to contribute or collaborate?"></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">SUBMIT REQUEST</button>
+                </form>
+                <div class="modal-footer">
+                    <p>Follow our journey on Instagram</p>
+                    <a href="https://instagram.com/pratycreates" target="_blank"
+                        class="instagram-link">pratycreates</a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-bottom container">
+            <div class="logo-small">Crystaliś</div> 
+            <p>&copy; 2026 Crystaliś by Pratyaksha. All Rights Reserved.</p>
+        </div>
+    </footer> 
+ 
+    <div id="customize-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>CUSTOMIZE YOUR PIECE</h2>
+            <p>Tell us your preferences and we'll craft a unique masterpiece for you.</p>
+            <form id="customization-form" action="https://formspree.io/f/xdayvopv" method="POST">
+
+                <div class="form-group">
+                    <label for="full-name">Full Name</label>
+                    <input type="text" id="full-name" name="name" placeholder="Your name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="size">Size Preference</label>
+                    <select id="size" name="size">
+                        <option value="small">Small (Clutch)</option>
+                        <option value="medium">Medium (Handbag)</option>
+                        <option value="large">Large (Tote)</option>
+                    </select>
+                </div>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="height">Height (cm)</label>
+                        <input type="number" id="height" name="height" placeholder="e.g. 15">
+                    </div>
+                    <div class="form-group">
+                        <label for="width">Width (cm)</label>
+                        <input type="number" id="width" name="width" placeholder="e.g. 20">
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="colour">Primary Colour</label>
+                    <input type="text" id="colour" name="colour" placeholder="e.g. Midnight Blue / Gold">
+                </div>
+                <div class="form-group">
+                    <label for="notes">Additional Notes</label>
+                    <textarea id="notes" name="notes" rows="4"
+                        placeholder="Share any specific bead types or design inspirations..."></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary submit-btn">SUBMIT REQUEST</button>
+            </form>
+            <div class="modal-footer">
+                <p>Or for faster response, ping me on Instagram</p>
+                <a href="https://instagram.com/pratycreates" target="_blank" class="instagram-cta">
+                    <i class="fab fa-instagram"></i> @pratycreates
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
