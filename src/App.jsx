@@ -19,7 +19,7 @@ const products = [
   { id: 16, name: 'EMERALD ISLE', img: '/purseimages/5f4861d502f31aa619edee61342d6267.jpg' },
   { id: 17, name: 'OBSIDIAN NIGHT', img: '/purseimages/605207e9928b51005d07959781a54b0b.jpg' },
   { id: 18, name: 'QUARTZ SPARK', img: '/purseimages/6548837d1d99b44c6ba283c4eb83c65c.jpg' },
-  { id: 19, name: 'RUBY EMBER', img: '/purseimages/6aa64bb34cfd5c6003ef90c59a1e7983.jpg' },
+  { id: 19, name: 'RUBY EMBER', img: '/purseimages/addpic.jpg' },
   { id: 20, name: 'MIDNIGHT EMBER', img: '/purseimages/71883dba1242944b3b45b8a36b52ecef.jpg' },
   { id: 21, name: 'JADE WHISPER', img: '/purseimages/77b8b510504ad2c566ceab0502028b62.jpg' },
   { id: 22, name: 'OPAL DREAM', img: '/purseimages/77d6a44063e71329cc33d5b7fe930f41.jpg' },
@@ -211,8 +211,16 @@ function App() {
         </section>
 
         <section className="products-grid container">
-          {products.map(product => (
-            <div key={product.id} className="product-card" data-aos="fade-up" onClick={() => setCustomizeProduct(product)} role="button" aria-label={`View and customize ${product.name}`}>
+          {products.map((product, index) => (
+            <div 
+              key={product.id} 
+              className="product-card" 
+              data-aos="fade-up" 
+              data-aos-delay={index % 4 * 100} 
+              onClick={() => setCustomizeProduct(product)} 
+              role="button" 
+              aria-label={`View and customize ${product.name}`}
+            >
               <div className="product-image">
                 <img src={product.img} alt={product.name} />
                 <div className="product-overlay">
