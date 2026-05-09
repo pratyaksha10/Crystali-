@@ -160,11 +160,14 @@ function App() {
       <main>
         <section className="hero" id="home">
           <div className="hero-bg">
-            <img src="/purseimages/heropicture.avif" alt="Crystaliś Luxury Editorial" />
+            <img src="/purseimages/heropicture.avif" alt="Crystaliś Luxury Handcrafted Beaded Purse Editorial - Artistic Fashion Photography" decoding="async" fetchpriority="high" />
           </div>
           <div className="hero-content">
-            <h1 className="reveal-text">THE ART OF <br /><span>PRECISION</span></h1>
-            <p className="fade-in">Meticulously handcrafted, one bead at a time.</p>
+            <h1 className="reveal-text">
+              THE ART OF <br /><span>PRECISION</span>
+              <span className="sr-only"> - Handcrafted Beaded Purses & Luxury Crystal Bags</span>
+            </h1>
+            <p className="fade-in">Meticulously handcrafted luxury beaded purses and crystal bags, one bead at a time. The ultimate artisanal fashion accessory for weddings, parties, and elite events.</p>
             <div className="hero-actions fade-in">
               <a href="#collections" className="btn btn-primary">EXPLORE COLLECTION</a>
               <button onClick={() => setCustomizeProduct({ name: 'Custom Design', img: '/purseimages/heropicture.avif' })} className="btn btn-secondary">CUSTOMIZE YOUR DESIGN</button>
@@ -196,18 +199,18 @@ function App() {
             </div>
             <div className="intro-image-container" data-aos="reveal-right">
               <div className="image-wrapper main-img">
-                <img src="/purseimages/0a5ff4566899da9f41b2c994a704a053.jpg" alt="Detail of beaded craftsmanship" />
+                <img src="/purseimages/0a5ff4566899da9f41b2c994a704a053.jpg" alt="Exquisite handcrafted beaded purse detail showing precision craftsmanship and intricate beadwork" loading="lazy" decoding="async" />
               </div>
               <div className="image-wrapper sub-img" data-aos="fade-left" data-aos-delay="300">
-                <img src="/purseimages/0d53abf614a4e5b642a635fe63b141cf.jpg" alt="Beaded texture close-up" />
+                <img src="/purseimages/0d53abf614a4e5b642a635fe63b141cf.jpg" alt="Close-up of luxury crystal bead texture on a designer bag by Crystaliś" loading="lazy" decoding="async" />
               </div>
             </div>
           </div>
         </section>
 
         <section className="collection-intro container" id="collections">
-          <h2 className="section-title">COLLECTION</h2>
-          <p className="section-subtitle">A symphony of light and texture, captured in glass and silk.</p>
+          <h2 className="section-title">CRYSTALIŚ BEADED COLLECTION</h2>
+          <p className="section-subtitle">A symphony of light and texture, captured in glass and silk. Discover our exclusive range of handcrafted luxury bags and beaded clutches for every occasion in India.</p>
         </section>
 
         <section className="products-grid container">
@@ -222,7 +225,7 @@ function App() {
               aria-label={`View and customize ${product.name}`}
             >
               <div className="product-image">
-                <img src={product.img} alt={product.name} />
+                <img src={product.img} alt={`${product.name} - Handcrafted Luxury Beaded Purse by Crystaliś`} loading="lazy" decoding="async" />
                 <div className="product-overlay">
                   <span className="btn-quick-view">CUSTOMIZE YOUR DESIGN</span>
                 </div>
@@ -241,10 +244,32 @@ function App() {
           </div>
         </section>
 
+        <section className="faq-section container" id="faq">
+          <h2 className="section-title">FREQUENTLY ASKED QUESTIONS</h2>
+          <div className="faq-grid">
+            <div className="faq-item" data-aos="fade-up">
+              <h3>How long does it take to craft a beaded purse?</h3>
+              <p>Each piece is meticulously handcrafted, taking anywhere from 40 to 100 hours depending on the complexity and bead count. As I'm a full-time software engineer, delivery typically takes 3-6 weeks.</p>
+            </div>
+            <div className="faq-item" data-aos="fade-up" data-aos-delay="100">
+              <h3>Do you offer custom designs and sizes?</h3>
+              <p>Absolutely! Crystaliś specializes in bespoke beaded artistry. You can customize the shape, size (up to 50x50cm), colour gradients, and even add custom motifs or initials.</p>
+            </div>
+            <div className="faq-item" data-aos="fade-up" data-aos-delay="200">
+              <h3>Do you ship luxury bags across India?</h3>
+              <p>Yes, we provide shipping all across India. The shipping charges are already included in the cost of the purse, so there are no hidden fees at checkout.</p>
+            </div>
+            <div className="faq-item" data-aos="fade-up" data-aos-delay="300">
+              <h3>What materials are used in Crystaliś bags?</h3>
+              <p>We use high-quality crystal beads, glass beads, and durable silk/nylon threads. Every bead is hand-selected to ensure maximum brilliance and longevity.</p>
+            </div>
+          </div>
+        </section>
+
         <section className="newsletter container" id="join">
           <div className="newsletter-inner">
             <h3>Join the Craft</h3>
-            <p>Be part of our artisanal journey and collaborate on future masterpieces.</p>
+            <p>Be part of our artisanal journey and collaborate on future masterpieces. Stay updated with our latest luxury beaded handbag collections.</p>
             <div className="newsletter-actions">
               <button onClick={() => setIsJoinModalOpen(true)} className="btn btn-dark-outline">JOIN US</button>
               <button onClick={() => setIsGetInTouchModalOpen(true)} className="btn btn-dark-outline">GET IN TOUCH</button>
